@@ -1,0 +1,10 @@
+npx create-react-app react-electron-demo
+cd react-electron-demo
+
+npm install --save-dev electron electron-builder cross-env
+
+add script,build,homepage and main in package.json
+
+npm start      ->     npm run electron-dev
+
+npm run build  ->    npm run electron-pack
